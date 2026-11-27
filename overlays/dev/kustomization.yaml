@@ -4,4 +4,4 @@ resources:
   - ../../base
 replicas:
   - name: account-service
-    count: 1
+    count: 2
